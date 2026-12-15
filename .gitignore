@@ -1,0 +1,32 @@
+# Visual Studio / .NET build output
+.vs/
+bin/
+obj/
+x64/
+*.user
+*.tlog
+*.pdb
+*.ipch
+.deploy-staging/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# 런타임 데이터 (DB, 로그, 검사 이미지)
+*.db
+*.sqlite3
+*.log
+inspection_images/
+stage1_results/
+live_results*/
+
+# 모델 가중치 (용량 문제로 저장소에 포함하지 않음)
+RaspberryPi/models/
+*.pt
+
+# 백업 파일
+*.bak
+*.backup_*

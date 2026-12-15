@@ -1,0 +1,6 @@
+flask>=3.0,<4
+ultralytics          # YOLO11n 추론 (best_v3.pt)
+numpy
+pyserial             # Arduino(컨베이어) 시리얼 통신
+gpiozero             # 서보모터 / RGB LED / 부저
+# OpenCV는 Raspberry Pi OS의 apt 패키지(python3-opencv) 또는 기존 venv의 opencv-python 사용

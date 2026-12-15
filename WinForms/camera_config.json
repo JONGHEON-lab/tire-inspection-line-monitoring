@@ -1,0 +1,4 @@
+﻿{
+    "CameraBaseUrl":  "http://192.168.0.209:5001",
+    "PiControlToken":  "YOUR_PI_CONTROL_TOKEN"
+}
