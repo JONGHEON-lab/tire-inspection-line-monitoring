@@ -8,6 +8,12 @@ Raspberry Pi와 YOLO·OpenCV 기반 **타이어 불량 검사 및 실시간 설�
 - **인원**: 5명 (1팀: 김초아(팀장), 조시현(부팀장), 노종헌, 노원종, 유동호)
 - **개발 환경**: Python · YOLO11n(Ultralytics) · OpenCV · Flask / C# WinForms(.NET 8) / C++ MFC / TCP/IP · SQLite / Raspberry Pi · Arduino
 
+## 시연영상
+
+[![시연영상 보기](https://img.youtube.com/vi/RCaEea3_SAk/hqdefault.jpg)](https://youtu.be/RCaEea3_SAk)
+
+▶ [YouTube에서 시연영상 보기](https://youtu.be/RCaEea3_SAk)
+
 ## 프로젝트 목표
 
 - **불량 검사 자동화**: 머신비전 기반 타이어 불량 판별 및 컨베이어·서보모터 연동
